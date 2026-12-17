@@ -31,6 +31,8 @@ All of them only read.
 Needs Python 3.12+, [uv](https://docs.astral.sh/uv/) and an OpenAI API key.
 
 ```powershell
+git clone https://github.com/dheerajshetty5010/mcp-notes-github-agent.git
+cd mcp-notes-github-agent
 uv sync
 copy .env.example .env    # then add your key
 uv run python agent.py "When does Atlas launch?"
@@ -51,3 +53,7 @@ Python.
 
 [Requirements](docs/PRD.md) · [Complete flow](docs/FLOW.md) · [Testing](docs/TESTING.md) ·
 [Roadmap](docs/ROADMAP.md) · [Instructions for AI coding tools](AGENTS.md)
+
+## License
+
+[MIT](LICENSE)

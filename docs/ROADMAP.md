@@ -4,7 +4,7 @@
 
 **Next**
 
-- [ ] Publish to GitHub
+- [x] Publish to GitHub
 - [ ] Try the server from a second MCP client
 - [ ] Search by meaning, if keyword search proves too weak on real notes
 
